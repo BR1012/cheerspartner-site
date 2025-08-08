@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>CHEERS & PARTNER — Creative Agency</title>
+<meta name="description" content="CHEERS & PARTNER — Turning Creativity into Attention. Research-driven creative agency.">
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:#000;color:#fff;font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.header{position:sticky;top:0;backdrop-filter:saturate(180%) blur(8px);background:rgba(0,0,0,.6);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{height:68px;display:flex;align-items:center;justify-content:space-between}
+.nav .links a{opacity:.8;margin-left:24px}
+.nav .links a:hover{opacity:1}
+.brand{font-weight:800;letter-spacing:.06em}
+.hero{padding:120px 0}
+.tag{display:inline-flex;align-items:center;border:1px solid rgba(255,255,255,.15);padding:8px 12px;border-radius:999px;font-size:12px;opacity:.9}
+h1{font-size:56px;line-height:1.05;margin:24px 0 16px}
+p.lead{font-size:18px;max-width:800px;opacity:.85}
+.cta{display:flex;gap:16px;margin-top:24px}
+.btn{padding:14px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.15);font-weight:600}
+.btn.primary{background:#fff;color:#000;border-color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:40px}
+.card{border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;background:rgba(255,255,255,.03)}
+.card h3{margin:8px 0 6px}
+.card p{opacity:.8;font-size:14px}
+.section-title{display:flex;align-items:center;justify-content:space-between;margin:8px 0 0}
+.kicker{display:inline-block;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:6px 10px;font-size:11px}
+.footer{border-top:1px solid rgba(255,255,255,.08);margin-top:80px}
+.footer .inner{padding:32px 0;display:flex;justify-content:space-between;opacity:.7;font-size:12px}
+.lang{border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 10px;font-size:12px;opacity:.85}
+.notice{font-size:12px;opacity:.6;margin-top:8px}
+.hidden{display:none}
+</style>
+<script>
+function setLang(l){
+  const en = document.querySelectorAll('[data-lang="en"]');
+  const zh = document.querySelectorAll('[data-lang="zh"]');
+  en.forEach(n=>n.classList.toggle('hidden', l!=='en'));
+  zh.forEach(n=>n.classList.toggle('hidden', l!=='zh'));
+  document.getElementById('langBtn').innerText = l==='en' ? 'EN' : '中';
+}
+document.addEventListener('DOMContentLoaded',()=>setLang('en'));
+</script>
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <div class="brand">CHEERS &amp; PARTNER</div>
+    <div class="links">
+      <a href="#work" data-lang="en">Work</a>
+      <a href="#services" data-lang="en">Services</a>
+      <a href="#about" data-lang="en">About</a>
+      <a href="#contact" data-lang="en">Contact</a>
+
+      <a href="#work" data-lang="zh" class="hidden">作品</a>
+      <a href="#services" data-lang="zh" class="hidden">业务</a>
+      <a href="#about" data-lang="zh" class="hidden">关于</a>
+      <a href="#contact" data-lang="zh" class="hidden">联系</a>
+      <button id="langBtn" class="lang" onclick="setLang(document.getElementById('langBtn').innerText==='EN'?'zh':'en')">EN</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <section class="hero">
+    <span class="tag" data-lang="en">Research-Driven Creative Agency</span>
+    <span class="tag hidden" data-lang="zh">研学型创意公司</span>
+
+    <h1 data-lang="en">CHEERS &amp; PARTNER — Turning Creativity into Attention</h1>
+    <h1 class="hidden" data-lang="zh">CHEERS &amp; PARTNER — 让创意力成为注意力</h1>
+
+    <p class="lead" data-lang="en">We believe in “Strategy as the cornerstone” — precise and systematic approaches that produce distinctive creative assets and integrated brand solutions.</p>
+    <p class="lead hidden" data-lang="zh">我们坚持“策略为基石”，以精准、系统的方法产生独特内容资产与整合品牌解决方案。</p>
+
+    <div class="cta">
+      <a class="btn primary" href="#work" data-lang="en">View Work</a>
+      <a class="btn primary hidden" href="#work" data-lang="zh">浏览作品</a>
+
+      <a class="btn" href="#services" data-lang="en">Our Services</a>
+      <a class="btn hidden" href="#services" data-lang="zh">我们的能力</a>
+
+      <!-- 待你上传 assets/portfolio.pdf 后，这个按钮就能下载 -->
+      <a class="btn" href="assets/portfolio.pdf" data-lang="en">Download Portfolio PDF</a>
+      <a class="btn hidden" href="assets/portfolio.pdf" data-lang="zh">下载作品集 PDF</a>
+    </div>
+    <div class="notice">Tip: 首次上线先不带 PDF / logo，站跑起来后我再带你网页上传两份文件即可。</div>
+  </section>
+
+  <section id="work">
+    <div class="section-title">
+      <span class="kicker" data-lang="en">Selected Projects</span>
+      <span class="kicker hidden" data-lang="zh">精选作品</span>
+      <a href="#contact" data-lang="en">Get a Proposal →</a>
+      <a href="#contact" class="hidden" data-lang="zh">索取方案 →</a>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>Livat</h3><p>Integrated Marketing / 10th Anniversary Film</p></div>
+      <div class="card"><h3>Qujiang Creative Valley</h3><p>Positioning / City-Level Activation</p></div>
+      <div class="card"><h3>G Park (Laochenggen)</h3><p>Annual AOR / Local Brand Upgrade</p></div>
+      <div class="card"><h3>Zhongda International</h3><p>Brand Activation / Gift Card IP</p></div>
+      <div class="card"><h3>Gatorade China</h3><p>Always-on / Sports Content</p></div>
+      <div class="card"><h3>Duolingo English Test</h3><p>Brand TVC</p></div>
+      <div class="card"><h3>Vanke Plaza (Chang'an)</h3><p>Opening IMC / Seasonal IP</p></div>
+      <div class="card"><h3>CityOn (Xi'an)</h3><p>Original Cultural IP / Long-termism</p></div>
+    </div>
+  </section>
+
+  <section id="services" style="margin-top:48px;">
+    <div class="section-title">
+      <span class="kicker" data-lang="en">Our Services</span>
+      <span class="kicker hidden" data-lang="zh">业务板块</span>
+      <span style="opacity:.6" data-lang="en">Strategy × Design × Content × Events</span>
+      <span style="opacity:.6" class="hidden" data-lang="zh">策略 × 设计 × 内容 × 事件</span>
+    </div>
+    <div class="grid">
+      <div class="card"><h3 data-lang="en">Strategy & Creative</h3><h3 data-lang="zh" class="hidden">策略与创意</h3><p data-lang="en">Industry research, brand building, IMC, event & media.</p><p data-lang="zh" class="hidden">行业研究、品牌建立、整合营销、活动与媒介。</p></div>
+      <div class="card"><h3 data-lang="en">Brand Visual Identity</h3><h3 data-lang="zh" class="hidden">品牌视觉体系</h3><p data-lang="en">Logo system, applications, packaging, guidelines.</p><p data-lang="zh" class="hidden">标识系统、延展、包装、视觉规范。</p></div>
+      <div class="card"><h3 data-lang="en">Film Production</h3><h3 data-lang="zh" class="hidden">影视制片</h3><p data-lang="en">TVC / brand / city films; 3D & social video.</p><p data-lang="zh" class="hidden">TVC/品牌/城市影片；三维与视频号。</p></div>
+      <div class="card"><h3 data-lang="en">Culture & Events</h3><h3 data-lang="zh" class="hidden">文化与活动</h3><p data-lang="en">Original IP, curation, pop-up, installations.</p><p data-lang="zh" class="hidden">原创IP、策展、快闪、装置。</p></div>
+    </div>
+  </section>
+
+  <section id="about" style="margin-top:48px;">
+    <div class="grid">
+      <div class="card"><h3 data-lang="en">About Us</h3><h3 data-lang="zh" class="hidden">关于我们</h3>
+        <p data-lang="en">Founded in 2013. Research-driven creative agency delivering actionable strategies and integrated campaigns.</p>
+        <p data-lang="zh" class="hidden">成立于 2013。以研究为驱动的创意公司，提供可落地的策略与整合传播。</p>
+      </div>
+      <div class="card"><h3 data-lang="en">Values & Methodology</h3><h3 data-lang="zh" class="hidden">价值观与方法</h3>
+        <p data-lang="en"><b>Strategy as cornerstone.</b> <b>Multi-disciplinary craft.</b> <b>Industry learning.</b></p>
+        <p data-lang="zh" class="hidden"><b>策略为基石。</b> <b>多元创意能力。</b> <b>行业自驱学习。</b></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="margin-top:48px;">
+    <div class="grid">
+      <div class="card">
+        <h3 data-lang="en">Let’s Turn Creativity → Attention</h3>
+        <h3 class="hidden" data-lang="zh">把创意力 → 注意力</h3>
+        <p data-lang="en">Email / phone below, or leave a message via form.</p>
+        <p class="hidden" data-lang="zh">直接邮件或电话联系，也可通过表单留言。</p>
+        <div style="display:grid;gap:8px;margin-top:8px;opacity:.85">
+          <div>✉️ Borong.liu@cheerspartner.com</div>
+          <div>📞 15829029217</div>
+          <div>📍 Xi'an · Shanghai · Remote</div>
+        </div>
+        <p class="notice" data-lang="en">Demo form omitted for first deploy; I’ll wire it next.</p>
+        <p class="notice hidden" data-lang="zh">首版先不接表单，稍后我来接。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container inner">
+    <div>© <script>document.write(new Date().getFullYear())</script> CHEERS &amp; PARTNER. All rights reserved.</div>
+    <div data-lang="en">Work · Services · About · Contact</div>
+    <div class="hidden" data-lang="zh">作品 · 业务 · 关于 · 联系</div>
+  </div>
+</footer>
+</body>
+</html>
